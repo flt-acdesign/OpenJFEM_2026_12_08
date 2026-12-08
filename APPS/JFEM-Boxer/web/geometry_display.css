@@ -1,0 +1,68 @@
+:is(#panel-displaygeometry,#panel-displayenvironment,#panel-displayloads) fieldset, #result-reaction-controls { min-width:0; margin:12px 0; padding:12px; border:1px solid var(--border,#344a5d); border-radius:8px; }
+:is(#panel-displaygeometry,#panel-displayenvironment,#panel-displayloads) legend { padding:0 6px; color:var(--text,#dce7f2); font-weight:600; }
+:is(#panel-displaygeometry,#panel-displayenvironment,#panel-displayloads) .display-control { gap:10px; }
+.geometry-appearance input[type="color"] { width:64px; flex:none; }
+.geometry-appearance select { max-width:60%; }
+.geometry-appearance input[type="range"] { min-width:0; max-width:65%; }
+#panel-displaygeometry #geometry-context { padding:0; border:0; }
+#panel-displaygeometry #reference-panel { margin-top:18px; }
+:is(#geometry-case-select,#mass-case-select,#summary-case-select,#inspect-case-select) { box-sizing:border-box; width:100%; min-width:0; padding:6px; margin-bottom:10px; font:inherit; font-size:12px; color:var(--text); background:#0e1319; border:1px solid var(--line); border-radius:4px; }
+#group-mass [id="row-mass.structural_representation"] { grid-template-columns:minmax(0,1fr); }
+.geometry-entity-card { position:relative; }
+:is(#panel-displaygeometry,#panel-displayenvironment) .geometry-entity-card { margin:6px 0; padding:8px; border-radius:5px; }
+.geometry-entity-card > .geometry-card-title { position:absolute; width:1px; height:1px; margin:-1px; padding:0; clip-path:inset(50%); overflow:hidden; white-space:nowrap; }
+.geometry-card-header,.geometry-aero-header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:7px; }
+.geometry-card-name,.geometry-visibility { min-width:0; flex:1 1 115px; font-size:12px; line-height:1.35; overflow-wrap:anywhere; }
+.geometry-card-header .geometry-visibility,.geometry-static-card .geometry-visibility { display:flex; gap:7px; align-items:center; margin:0; }
+.geometry-visibility input[type=checkbox] { flex:none; }
+.geometry-visibility .count { flex:none; white-space:nowrap; }
+.geometry-visibility .swatch { flex:none; }
+.geometry-card-fields { display:flex; flex:none; align-items:center; justify-content:flex-end; gap:6px; }
+:is(.geometry-card-fields,.geometry-static-card) .geometry-inline-control { display:flex; align-items:center; flex:none; gap:5px; margin:0; font-size:11px; }
+.geometry-card-fields .geometry-color { font-size:0; gap:0; }
+.geometry-card-fields input[type=color],.geometry-static-card input[type=color] { width:32px; height:26px; min-width:32px; padding:2px; border-radius:4px; }
+.geometry-card-fields .geometry-finish { font-size:0; gap:0; }
+.geometry-card-fields select { width:112px; max-width:112px; padding:4px; font:inherit; font-size:11px; }
+.geometry-appearance .geometry-card-fields .display-control select { box-sizing:border-box; width:112px; min-width:112px; max-width:112px; }
+.geometry-inline-control .geometry-control-caption { position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+#aerodynamic-appearance .geometry-card-fields .display-control { width:auto; max-width:none; gap:0; }
+#aerodynamic-appearance .geometry-card-fields select { box-sizing:border-box; width:112px; min-width:112px; max-width:112px; font-size:11px; padding:4px; }
+.geometry-appearance .geometry-card-opacity { display:flex; align-items:center; gap:7px; margin:7px 0 0; font-size:11px; }
+.geometry-card-opacity input[type=range] { min-width:40px; max-width:none; flex:1; width:100%; margin:0; }
+.geometry-card-opacity output { flex:none; min-width:32px; text-align:right; font-variant-numeric:tabular-nums; }
+.geometry-card-opacity[hidden] { display:none!important; }
+.geometry-reference-wire { display:flex; gap:4px; align-items:center; margin:0; font-size:11px; }
+.geometry-compact-section .geometry-static-card { display:flex; align-items:center; flex-wrap:wrap; gap:7px; padding:8px 0; border-top:1px solid var(--border,#344a5d); }
+#panel-displaygeometry #geometry-results { padding:8px; margin:8px 0; }
+.geometry-card-action { font-size:11px; padding:4px 6px; }
+.geometry-secondary-note,.geometry-card-notes { font-size:11px; line-height:1.4; margin:6px 0 0; }
+.geometry-card-notes summary { cursor:pointer; color:var(--muted,#a8bdcc); }
+.geometry-card-notes p { margin:6px 0; }
+.geometry-compact-option { margin:7px 0 0; font-size:11px; }
+.geometry-section-toggle { display:flex; gap:7px; align-items:center; margin:8px 0 5px; font-size:12px; font-weight:600; }
+.geometry-aero-card { margin:6px 0; padding:8px; border:1px solid var(--border,#344a5d); border-radius:5px; }
+.geometry-airfoil-appearance { margin:8px 0; }
+.geometry-compact-references #reference-panel { margin-top:8px!important; }
+#panel-displaygeometry #loft-cut-controls { margin:7px 0; padding:8px; }
+#panel-displaygeometry #loft-cut-controls :is(label,.pick-note) { font-size:11px; }
+.geometry-control-parking[hidden] { display:none!important; }
+.geometry-duplicate-control { display:none!important; }
+.geometry-plane-dimensions { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px 12px; margin-top:10px; }
+.geometry-plane-dimensions .display-control { display:grid; gap:5px; margin:0; font-size:12px; }
+.geometry-plane-dimensions .display-control input { box-sizing:border-box; width:100%; max-width:none; min-width:0; }
+.geometry-plane-dimensions .display-control[hidden] { display:none!important; }
+.geometry-card-notes { padding-top:5px; }
+.geometry-card-notes summary { padding:3px 0; line-height:1.45; }
+.geometry-card-notes summary:focus-visible { outline:2px solid var(--accent,#58afff); outline-offset:3px; border-radius:3px; }
+.geometry-entity-card:disabled { opacity:.55; }
+.geometry-entity-card[hidden],.geometry-static-card[hidden] { display:none!important; }
+.geometry-compact-references .display-section-heading { margin:18px 0 8px; font-size:13px; color:var(--text,#dce7f2); font-weight:600; }
+#panel-displayenvironment #environment-appearance-controls { margin-top:14px; }
+#panel-displayenvironment #display-view-planes[hidden] { display:none!important; }
+#panel-displaygeometry #geometry-results .geometry-card-notes { border-top:1px solid var(--border,#344a5d); }
+#panel-displaygeometry #loft-cut-controls .geometry-card-header { margin-top:2px; }
+.geometry-reference-placement { margin-top:12px; padding-top:10px; border-top:1px solid var(--border,#344a5d); }
+.geometry-reference-placement>summary { cursor:pointer; color:var(--text,#dce7f2); font-size:12px; font-weight:600; }
+.geometry-reference-placement[hidden] { display:none!important; }
+.geometry-reference-placement .reference-content { margin-top:10px; }
+.geometry-entity-card>.geometry-card-action { margin-top:8px; }

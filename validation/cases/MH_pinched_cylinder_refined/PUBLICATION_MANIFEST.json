@@ -1,0 +1,70 @@
+{
+  "schema": "jfem.validation.published_case.v1",
+  "case_id": "MH_pinched_cylinder_refined",
+  "solver_revision": "Archived solver build used for this recorded run",
+  "built_utc": "2026-12-08T17:11:30.647376+00:00",
+  "evidence_class": "Published shell benchmark",
+  "artifact_provenance": "Publicly curated input, native JFEM output and original figures; sources and limits in case.json and adjacent notices.",
+  "files": {
+    "case.json": {
+      "sha256": "b85219592e74d77ff63a09c77923c523dad2f6b08be8b4d55c82836e01c51239",
+      "bytes": 2885
+    },
+    "case_card.pdf": {
+      "sha256": "b1ac90417d41db885cdd02d389a1a0eccf7bc16a3316fdc562530841c1d98d82",
+      "bytes": 329397
+    },
+    "case_card_receipt.json": {
+      "sha256": "5ddcec2e3112950d703778bf8acfe40cbc1c20884bb15efd7ba3623417b0e8b8",
+      "bytes": 1100
+    },
+    "figures/deformation.png": {
+      "sha256": "eb6bb0ce8fcd8360aa0cdb5e7122d0e0ab09f40d41a647c2a890a9ed82be30cd",
+      "bytes": 199479
+    },
+    "figures/deformation.svg": {
+      "sha256": "86a87ce155b733a34b8409b4a871b8477406cfbca24e6f2b794b6998fc52978b",
+      "bytes": 292626
+    },
+    "figures/response.png": {
+      "sha256": "0ab30c2b8dffb2e925dd2e54366c67d60160b1c81a4e1cb15c48eff6436f1996",
+      "bytes": 75960
+    },
+    "figures/response.svg": {
+      "sha256": "0a60946b1b536001652175c384f5ca0b85c1d76b84fed60d794f11f85ae646d8",
+      "bytes": 13982
+    },
+    "metrics.csv": {
+      "sha256": "a8e55f56917c719cb4ab4589a652bb818f5b52e3e3240ef9ffe67eeb75e8d953",
+      "bytes": 187
+    },
+    "model.bdf": {
+      "sha256": "8b8d60a0b45001dcdf34a76348449305468aec9c7a70f71e76acf3e341d9d822",
+      "bytes": 65857
+    },
+    "results/pinched_cylinder_refined.jfem": {
+      "sha256": "aeb4ccfddab0b56841c06f83f0a95412e8c05450afc36b0b487805d7b6b779b5",
+      "bytes": 58112
+    },
+    "results/pinched_cylinder_refined.JU.JSON": {
+      "sha256": "e5d305dcd0208fedfb2d9a2223b841ab22e7aacc06e1a805b78c11854fa28c45",
+      "bytes": 184494
+    },
+    "results/pinched_cylinder_refined.TIMINGS.JSON": {
+      "sha256": "b6d33fc62e338c3a70325caf7f5d83f0e08202cfd1115814fac938850f0b6d28",
+      "bytes": 16727
+    },
+    "results/provenance.json": {
+      "sha256": "56994c58c256882f7835598fa069279587c037b8481dda8c8f4b474edd3e5efe",
+      "bytes": 1436
+    },
+    "results/results.json": {
+      "sha256": "85f197ff5977c7482c44d66ed35c3b380e4e4cb5bb5a40b5cc0b1372bcd93b2b",
+      "bytes": 865
+    },
+    "results/visual_data.json": {
+      "sha256": "0bff8ce0813489f4b4e9c83a6896f8f75240f20941911b4a4a3c31a8c5aea032",
+      "bytes": 304601
+    }
+  }
+}

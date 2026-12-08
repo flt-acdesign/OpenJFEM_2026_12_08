@@ -1,0 +1,229 @@
+{
+  "schema": "jfem.validation.published_collection.v1",
+  "built_utc": "2026-12-08T17:11:30.647376+00:00",
+  "solver_revision": "Recorded runs are identified by their input and source checksums in the per-case receipts.",
+  "scope": "18 core benchmark folders retain57 completed analyses and one partial cylinder diagnostic; the original published uCRM9 study adds2 completed analyses. Recorded older results are not claimed as reruns of the latest solver source.",
+  "cases": [
+    {
+      "id": "ACA01",
+      "folder": "cases/ACA01",
+      "manifest_sha256": "e493b0ad346d135e3156c1bc028d63daa22a1817bccd90137918b172736d8874",
+      "pdf_sha256": "7ed3c987d7f170e3eefb41a10569ae66176ddddac585015521da4e3439d35381",
+      "pdf_pages": 2,
+      "native_binary_count": 10,
+      "figure_png_count": 3,
+      "file_count": 46,
+      "bytes": 1084034
+    },
+    {
+      "id": "ACA02",
+      "folder": "cases/ACA02",
+      "manifest_sha256": "157543528d7aa365fbeb5b9a4381e4d72edecec3dc839e32168173cedb1ca19c",
+      "pdf_sha256": "0de0dd318835bc5aeb60b2f18347d2b8998200888422d0548ee5acbfba6a8e95",
+      "pdf_pages": 2,
+      "native_binary_count": 6,
+      "figure_png_count": 2,
+      "file_count": 33,
+      "bytes": 437986
+    },
+    {
+      "id": "ACA03",
+      "folder": "cases/ACA03",
+      "manifest_sha256": "3319c0b731f77390d63110ef76b42a1c46b6abb7a513d3f7d60ba722f0a3716d",
+      "pdf_sha256": "267891f14b7527396d792032aa4a1b7525ab4793214b6c0d34910bb1dd27058c",
+      "pdf_pages": 2,
+      "native_binary_count": 6,
+      "figure_png_count": 3,
+      "file_count": 36,
+      "bytes": 18728700
+    },
+    {
+      "id": "ACA04",
+      "folder": "cases/ACA04",
+      "manifest_sha256": "e0091be9d888f8d1e1ec7b0ad188777509fd02f54e7ae776c7ec406734139f4f",
+      "pdf_sha256": "9b8b7111eaedb62be8e1c0efbb8f70b5601d4c4fe6007e6c2a2588a86ce60991",
+      "pdf_pages": 2,
+      "native_binary_count": 6,
+      "figure_png_count": 4,
+      "file_count": 38,
+      "bytes": 18451167
+    },
+    {
+      "id": "ACA05",
+      "folder": "cases/ACA05",
+      "manifest_sha256": "8554b9ad73bb07583965946cb42a8e238e4c36093a0d0cc8b5f4bdf941eece05",
+      "pdf_sha256": "93350add6e978ee3562161d7e34065ed15500a2aeaea8826ee9e24de04720802",
+      "pdf_pages": 2,
+      "native_binary_count": 17,
+      "figure_png_count": 2,
+      "file_count": 67,
+      "bytes": 960235
+    },
+    {
+      "id": "BA_cylinder_axial_buckling",
+      "folder": "cases/BA_cylinder_axial_buckling",
+      "manifest_sha256": "02aec2bbebe4bb873da0d3cade5b7cb861f652e8e328103efc591fcf74ecd660",
+      "pdf_sha256": "5f777e08be0bd04fa55c36e6cd04971302e48d3aec4a3d1378102e3a5966fd60",
+      "pdf_pages": 2,
+      "native_binary_count": 3,
+      "figure_png_count": 3,
+      "file_count": 33,
+      "bytes": 3001647
+    },
+    {
+      "id": "CRM_uCRM9_published",
+      "folder": "cases/CRM_uCRM9_published",
+      "manifest_sha256": "938a932472e69cc9755ae76fb75d5f01b57b48da1567353bce0a6d3c5462baad",
+      "pdf_sha256": "7bbfeab0da04d22a9b8f5e7ffe3a76ed86d8ec41b2d8fca967362e2d279cf769",
+      "pdf_pages": 3,
+      "native_binary_count": 1,
+      "figure_png_count": 11,
+      "file_count": 68,
+      "bytes": 46289786
+    },
+    {
+      "id": "CRM_wingbox_modal",
+      "folder": "cases/CRM_wingbox_modal",
+      "manifest_sha256": "b934377c572ba3cf3b4feaaff0a9e3f39a42e39b60addbfcfd9daad69fe3b0a3",
+      "pdf_sha256": "8fc304eb052973dc4c91312562d5b5fb6062783fb3e4554a66962bbd574c18ca",
+      "pdf_pages": 2,
+      "native_binary_count": 1,
+      "figure_png_count": 19,
+      "file_count": 52,
+      "bytes": 110455068
+    },
+    {
+      "id": "MH_curved_beam_in_plane",
+      "folder": "cases/MH_curved_beam_in_plane",
+      "manifest_sha256": "9a4f9ac07307ad8aa5edc6457bf051cafec66b9c7d585db7e135ee87c108c6f8",
+      "pdf_sha256": "ea406d873e09aecf8332302ebe624bc49987e5547a1709e933f927450e61ce54",
+      "pdf_pages": 2,
+      "native_binary_count": 1,
+      "figure_png_count": 2,
+      "file_count": 15,
+      "bytes": 515078
+    },
+    {
+      "id": "MH_curved_beam_refined",
+      "folder": "cases/MH_curved_beam_refined",
+      "manifest_sha256": "863f556d55787c20d70e93b8aae35f08016115589ce814c5068b344521a53deb",
+      "pdf_sha256": "730bf21e38878527281429108de11c0bbda7d8d158acbce5d036cee90aee858c",
+      "pdf_pages": 2,
+      "native_binary_count": 1,
+      "figure_png_count": 2,
+      "file_count": 15,
+      "bytes": 728492
+    },
+    {
+      "id": "MH_hemispherical_shell",
+      "folder": "cases/MH_hemispherical_shell",
+      "manifest_sha256": "2a2cfe0c428f826b9f5fce2ca5ed4b540204c2e269dafae843929597404a639c",
+      "pdf_sha256": "28409293175a3b8c7ff4554792f6106effd4348de9ad6961c130bea3b9908d68",
+      "pdf_pages": 2,
+      "native_binary_count": 3,
+      "figure_png_count": 2,
+      "file_count": 30,
+      "bytes": 1107907
+    },
+    {
+      "id": "MH_pinched_cylinder",
+      "folder": "cases/MH_pinched_cylinder",
+      "manifest_sha256": "e98395d476021a2f598a4ac3f58945e340570905c63a9269c9f9acf8f003ad6f",
+      "pdf_sha256": "3be8f4629b00f3ae119f025f31167bb0f08ad7845dd7c0458061a1bbaacb22bd",
+      "pdf_pages": 2,
+      "native_binary_count": 1,
+      "figure_png_count": 2,
+      "file_count": 15,
+      "bytes": 520286
+    },
+    {
+      "id": "MH_pinched_cylinder_refined",
+      "folder": "cases/MH_pinched_cylinder_refined",
+      "manifest_sha256": "7985a764544c796867378c52256f01e7381c0044aace1797c267324ca92df38c",
+      "pdf_sha256": "b1ac90417d41db885cdd02d389a1a0eccf7bc16a3316fdc562530841c1d98d82",
+      "pdf_pages": 2,
+      "native_binary_count": 1,
+      "figure_png_count": 2,
+      "file_count": 15,
+      "bytes": 1547708
+    },
+    {
+      "id": "MH_scordelis_lo",
+      "folder": "cases/MH_scordelis_lo",
+      "manifest_sha256": "1f586b7ce78630f2828f57c2040fb9de696e3e0f12edef87def400ddc1c9d597",
+      "pdf_sha256": "79434ce78c118d0e5fcf83326ea1119a81fb58f8f603b5c897fc11bc9d116a71",
+      "pdf_pages": 2,
+      "native_binary_count": 3,
+      "figure_png_count": 2,
+      "file_count": 30,
+      "bytes": 1101124
+    },
+    {
+      "id": "MH_twisted_beam_in_plane",
+      "folder": "cases/MH_twisted_beam_in_plane",
+      "manifest_sha256": "47e2c99b59c9001b9a37d6b114ef80888dd4408e26fed47581ab2ec42d3d4b77",
+      "pdf_sha256": "2584c67bc7b320fa66e55163fcdca2f4a48e1bbe50a986c33a042a6cc02cacc5",
+      "pdf_pages": 2,
+      "native_binary_count": 1,
+      "figure_png_count": 2,
+      "file_count": 15,
+      "bytes": 443346
+    },
+    {
+      "id": "MH_twisted_beam_out_of_plane",
+      "folder": "cases/MH_twisted_beam_out_of_plane",
+      "manifest_sha256": "94c07eb97e04d291d3f57c24db8e990322d2c99ea330e1de12339eb9d54781f7",
+      "pdf_sha256": "c1c58f469632c3554d192553a5e0c7040bb548e57a50b354c2c1e774ea0e04b4",
+      "pdf_pages": 2,
+      "native_binary_count": 1,
+      "figure_png_count": 2,
+      "file_count": 15,
+      "bytes": 470772
+    },
+    {
+      "id": "MYSTRAN_sol101_simple",
+      "folder": "cases/MYSTRAN_sol101_simple",
+      "manifest_sha256": "a250e279a4d83af0e6d54e33fe23ede57a912846d6ee64a114bc55b0ae9acade",
+      "pdf_sha256": "97fdde4f42aa76f1ac6430b9271ee9f022cf5c74f7c54fd9c221a2eec53ab157",
+      "pdf_pages": 2,
+      "native_binary_count": 1,
+      "figure_png_count": 2,
+      "file_count": 16,
+      "bytes": 471149
+    },
+    {
+      "id": "MYSTRAN_sol105_buckling",
+      "folder": "cases/MYSTRAN_sol105_buckling",
+      "manifest_sha256": "7e400a887012aaa4380adb9a9dd09fbc9856738361ed84e516bdc49f59b07ab1",
+      "pdf_sha256": "e54e8cdded117be7834c4093ad55636173ebd55c8d39d76934d14e169ffb3d88",
+      "pdf_pages": 2,
+      "native_binary_count": 1,
+      "figure_png_count": 3,
+      "file_count": 18,
+      "bytes": 600357
+    },
+    {
+      "id": "TG_plate_uniaxial_buckling",
+      "folder": "cases/TG_plate_uniaxial_buckling",
+      "manifest_sha256": "11f9ae7c34fd1bf4c0cd9d19c427776c5177a28ff4e3c57de73d4eefcf29ae0f",
+      "pdf_sha256": "1314da35a7a144108d32a9616ac9326a899675d25d0c6a32497ca6c7d6a31b16",
+      "pdf_pages": 2,
+      "native_binary_count": 1,
+      "figure_png_count": 3,
+      "file_count": 17,
+      "bytes": 1184071
+    }
+  ],
+  "sources_sha256": {
+    "public_suite.yaml": "a3c24f7032422118e0debd8e9cc1b4c040747f39ed90992696f012bcbceec23d",
+    "run_public_suite.jl": "a5ddc5e00807b9a6ad626d75960b4261a642fc719c61a7d32b13851d0c6d297d",
+    "run_academic_cases.jl": "3f1051109f23fed784f6a866710b3755ad1809162caa522cb7ea65fb0bd38d96",
+    "generate_academic_cases.py": "6ad02e6798571c3a920de25d23f0f1f4b8cf8e9c348ae5d88f25e05e268d7d03",
+    "build_case_cards.py": "5f8875e1b54d5f531302f8787577f9fbf78a1ba9fb33e4d1a1f9b296e3cfafae",
+    "README.md": "0560803d423e0e10ecb92be9ca3d662bc4ccb635117bb188f29070d4f6f4bbab",
+    "VALIDATION_SUMMARY.md": "414acf70993b6deca482697fd53a9290cbc614be9b12edc1cbfdd63979026b0c",
+    "CASE_INVENTORY.csv": "a9432d3c316e59d9dbda9c863dbd941823bd2547a6f100f48b5222e84f5838cc",
+    "comparison.csv": "974a6444d580cb9c0a652448ae209b6450e73dbf89d6b40e9606e49bff5b566a",
+    "index.html": "3ef89625f98f0d0e5b21b34905ceb0da1d229dcb5bb5733b9edb8e16f198e601"
+  }
+}

@@ -1,0 +1,65 @@
+#panel-stressreport{min-width:0}
+.stress-report-load-policy{margin:8px 0 14px;padding:10px 12px;border:1px solid #3c6582;border-radius:6px;background:#112d40;min-width:0}
+.stress-report-load-policy legend{font-weight:600;padding:0 6px;color:#c4e1f5}
+.stress-report-load-policy p{margin:0 0 8px;font-size:13px;line-height:1.5}
+.stress-report-load-policy[data-invalid="true"]{border-color:#ef7272;color:#ffd0d0}
+.buckling-policy-results{overflow-x:auto;min-width:0}
+.buckling-policy-table{width:100%;min-width:300px;border-collapse:collapse;font-size:13px;line-height:1.45}
+.buckling-policy-table.compact{min-width:520px}
+.buckling-policy-table th,.buckling-policy-table td{padding:7px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line,#344b60)}
+.buckling-policy-table th{background:#18394c;color:#d1edff;font-weight:600}
+#tab-stressreport[data-analysis-state="current"]{color:#71e4ad}
+#tab-stressreport[data-analysis-state="stale"]{color:#ff858d}
+#tab-stressreport[data-analysis-state="empty"]{color:#94a3b3}
+.stress-report-controls,.stress-report-presentation{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin:8px 0}
+.stress-report-assessment{margin:8px 0 12px;padding:10px 12px;border:1px solid var(--line,#344b60);border-radius:6px;min-width:0}
+.stress-report-assessment legend{font-weight:600;padding:0 6px;color:#c4dbed}
+.stress-report-table-section{min-width:0;margin-top:16px;border-top:1px solid var(--line,#344b60)}
+.stress-report-tabs[hidden],.stress-report-tabs button[hidden]{display:none}
+.stress-report-field{display:flex;flex-direction:column;gap:6px;font-size:13px;min-width:0}
+.stress-report-field select,.stress-report-field input{width:100%;min-width:0;box-sizing:border-box}
+.stress-report-field[hidden]{display:none}
+.stress-report-tabs,.stress-report-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0}
+.stress-report-tabs button[aria-pressed="true"]{background:#176da8;border-color:#53adee;color:white}
+.stress-report-actions #btn-reserve-factor-table{background:#176da8;border-color:#53adee;color:#fff;font-weight:600}
+.stress-report-actions #btn-reserve-factor-table:hover:not(:disabled){background:#2586c7}
+.stress-report-field-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px 12px;margin:14px 0;padding:12px;border:1px solid var(--line,#344b60);border-radius:6px}
+.stress-report-field-controls[hidden]{display:none}
+.stress-report-field-controls legend{padding:0 6px;font-weight:600;color:#c4dbed}
+.stress-report-field-controls .pick-note,.stress-report-field-status{grid-column:1/-1;margin:0}
+.stress-report-field-tools{margin:0;align-items:end}
+.stress-report-field-tools{display:flex;flex-wrap:wrap;gap:8px}
+.stress-report-field-filter{display:inline-flex;align-items:center;gap:7px;font-size:13px;cursor:pointer;flex-basis:100%}
+.stress-report-field-filter input{width:auto;margin:0;accent-color:#2e9ee6}
+#stress-report-show-field{background:#176da8;border-color:#53adee;color:#fff}
+.stress-report-field-status{font-size:12px;color:#a8d4ee;line-height:1.45}
+.stress-report-field-status[data-blocked="true"]{color:#ffc078}
+@media(max-width:650px){.stress-report-field-controls{grid-template-columns:minmax(0,1fr)}}
+.stress-report-status{padding:12px;border-left:4px solid #e5a94f;background:#403421;color:#ffe0a6;line-height:1.5}
+.stress-report-status[data-complete="true"]{border-color:#53adee;background:#18394c;color:#d1edff}
+.stress-report-legend{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:12px;line-height:1.5;margin:12px 0;color:#b7cbd9}
+.stress-report-colorbar{display:inline-block;min-width:130px;width:180px;height:12px;border:1px solid #6e879b;border-radius:2px}
+.stress-report-table-scroll{overflow:auto;max-height:65vh;border:1px solid #38546b;border-radius:6px;background:#102231}
+.stress-report-table-scroll:focus-visible{outline:2px solid #53adee;outline-offset:2px}
+#stress-report-table{width:100%;border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums;font-size:13px;line-height:1.45;min-width:780px}
+#stress-report-table caption{text-align:left;padding:12px;font-weight:600;background:#142c40;color:#e4f3ff}
+#stress-report-table th,#stress-report-table td{padding:11px 13px;text-align:left;border-bottom:1px solid #304b60;vertical-align:top;max-width:300px;overflow-wrap:anywhere}
+#stress-report-table thead th{position:sticky;top:0;background:#243f54;color:#e1f1fc;z-index:1}
+#stress-report-table tbody tr:nth-child(even){background:#162d3f}
+#stress-report-table tbody th{min-width:115px}
+#stress-report-table small{display:block;color:#9fb8c9;font-size:11px;font-weight:400;margin-top:4px}
+.stress-report-value{display:inline-block;padding:5px 9px;border-radius:4px;font-weight:600;white-space:nowrap}
+.stress-report-value[data-reserve="below"]{background:#752b37;color:#ffdde2}
+.stress-report-value[data-reserve="within"]{background:#15577b;color:#dcf3ff}
+#panel-stressreport details{margin-top:14px;border:1px solid #38546b;border-radius:5px;padding:10px;font-size:13px;line-height:1.6}
+#panel-stressreport details p{margin:8px 0}
+#panel-stressreport summary{cursor:pointer;font-weight:600}
+
+.stress-report-value[data-reserve="threshold"]{background:#f5f6f8;color:#102235}
+
+.rf-high-number{display:inline-block;padding:1px 4px;border-radius:2px;color:#963e00;background:#fff1df}
+
+.stress-report-stale{padding:12px 14px;border:1px solid #d39a45;border-radius:6px;background:#493315;color:#ffdc99;line-height:1.5;font-weight:600;}
+.stress-report-stale[hidden]{display:none;}
+
+#stale-results-viewport-warning[data-rf-estimate="true"]{background:#493315;border-color:#d39a45;color:#ffdc99;}

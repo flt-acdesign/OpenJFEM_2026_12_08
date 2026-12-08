@@ -1,0 +1,858 @@
+# JFEM public validation and regression manifest.
+# Convergence entries run by default; diagnostic entries are excluded from qualification.
+
+- id: MH_curved_beam_in_plane
+  family: macneal_harder
+  bdf: cases/MH_curved_beam_in_plane/model.bdf
+  sol: 101
+  quantities:
+  - name: tip_disp_in_plane
+    kind: displacement
+    selector:
+      node: 7
+      dof: 2
+    reference:
+      kind: analytical
+      module: macneal_curved_beam
+      fn: tip_disp_in_plane
+      classification: published_benchmark
+    tol_rel: 0.02
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: MH_curved_beam_in_plane
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: MacNeal & Harder 1985, curved cantilever beam (Sec. 3)
+  license: Project-authored input based on cited published problem; source publication retains its copyright.
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  source_url: https://doi.org/10.1016/0168-874X(85)90003-4
+- id: MH_curved_beam_refined
+  family: macneal_harder
+  bdf: cases/MH_curved_beam_refined/model.bdf
+  sol: 101
+  quantities:
+  - name: tip_disp_in_plane
+    kind: displacement
+    selector:
+      node: 75
+      dof: 2
+    reference:
+      kind: analytical
+      module: macneal_curved_beam
+      fn: tip_disp_in_plane
+      classification: published_benchmark
+    tol_rel: 0.02
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: MH_curved_beam_refined
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: MacNeal & Harder 1985, curved cantilever beam (Sec. 3), refined 24x4 mesh
+  license: Project-authored input based on cited published problem; source publication retains its copyright.
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  source_url: https://doi.org/10.1016/0168-874X(85)90003-4
+- id: MH_twisted_beam_in_plane
+  family: macneal_harder
+  bdf: cases/MH_twisted_beam_in_plane/model.bdf
+  sol: 101
+  quantities:
+  - name: tip_disp_in_plane
+    kind: displacement
+    selector:
+      node: 25
+      dof: 3
+    reference:
+      kind: analytical
+      module: macneal_twisted_beam
+      fn: tip_disp_in_plane
+      classification: published_benchmark
+    tol_rel: 0.02
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: MH_twisted_beam_in_plane
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: MacNeal & Harder 1985, twisted cantilever beam (Sec. 4), in-plane load
+  license: Project-authored input based on cited published problem; source publication retains its copyright.
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  source_url: https://doi.org/10.1016/0168-874X(85)90003-4
+- id: MH_twisted_beam_out_of_plane
+  family: macneal_harder
+  bdf: cases/MH_twisted_beam_out_of_plane/model.bdf
+  sol: 101
+  quantities:
+  - name: tip_disp_out_of_plane
+    kind: displacement
+    selector:
+      node: 25
+      dof: 2
+    reference:
+      kind: analytical
+      module: macneal_twisted_beam
+      fn: tip_disp_out_of_plane
+      classification: published_benchmark
+    tol_rel: 0.05
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: MH_twisted_beam_out_of_plane
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: MacNeal & Harder 1985, twisted cantilever beam (Sec. 4), out-of-plane load
+  license: Project-authored input based on cited published problem; source publication retains its copyright.
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  source_url: https://doi.org/10.1016/0168-874X(85)90003-4
+- id: MH_scordelis_lo
+  family: macneal_harder
+  bdf: cases/MH_scordelis_lo/model.bdf
+  sol: 101
+  quantities:
+  - name: midedge_vertical_disp
+    kind: displacement
+    selector:
+      node: 5
+      dof: 3
+    reference:
+      kind: analytical
+      module: macneal_scordelis_lo
+      fn: midedge_vertical_disp
+      classification: published_benchmark
+    tol_rel: 0.1
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: MH_scordelis_lo
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: MacNeal & Harder 1985, Scordelis--Lo roof (Sec. 7)
+  license: Project-authored input based on cited published problem; source publication retains its copyright.
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  source_url: https://doi.org/10.1016/0168-874X(85)90003-4
+  convergence:
+  - id: MH_scordelis_lo_N08
+    family: macneal_harder
+    bdf: cases/MH_scordelis_lo/convergence/N08/model.bdf
+    sol: 101
+    quantities:
+    - name: midedge_vertical_disp
+      kind: displacement
+      selector:
+        node: 9
+        dof: 3
+      reference:
+        kind: analytical
+        module: macneal_scordelis_lo
+        fn: midedge_vertical_disp
+        classification: published_benchmark
+      tol_rel: 0.1
+    citation: MacNeal & Harder 1985, Scordelis--Lo roof (Sec. 7)
+    license: Project-authored convergence input based on cited published problem.
+    publication_role: mesh_convergence
+    mesh_axial: 8
+    mesh_circumferential: 8
+  - id: MH_scordelis_lo_N16
+    family: macneal_harder
+    bdf: cases/MH_scordelis_lo/convergence/N16/model.bdf
+    sol: 101
+    quantities:
+    - name: midedge_vertical_disp
+      kind: displacement
+      selector:
+        node: 17
+        dof: 3
+      reference:
+        kind: analytical
+        module: macneal_scordelis_lo
+        fn: midedge_vertical_disp
+        classification: published_benchmark
+      tol_rel: 0.1
+    citation: MacNeal & Harder 1985, Scordelis--Lo roof (Sec. 7)
+    license: Project-authored convergence input based on cited published problem.
+    publication_role: mesh_convergence
+    mesh_axial: 16
+    mesh_circumferential: 16
+- id: MH_pinched_cylinder
+  family: macneal_harder
+  bdf: cases/MH_pinched_cylinder/model.bdf
+  sol: 101
+  quantities:
+  - name: radial_disp_under_load
+    kind: displacement
+    selector:
+      node: 1
+      dof: 1
+    compare_abs: true
+    reference:
+      kind: analytical
+      module: macneal_pinched_cylinder
+      fn: radial_disp_under_load
+      classification: published_benchmark
+    tol_rel: 0.1
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: MH_pinched_cylinder
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: MacNeal & Harder 1985, pinched cylinder with diaphragms (Sec. 8)
+  license: Project-authored input based on cited published problem; source publication retains its copyright.
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  source_url: https://doi.org/10.1016/0168-874X(85)90003-4
+- id: MH_pinched_cylinder_refined
+  family: macneal_harder
+  bdf: cases/MH_pinched_cylinder_refined/model.bdf
+  sol: 101
+  quantities:
+  - name: radial_disp_under_load
+    kind: displacement
+    selector:
+      node: 1
+      dof: 1
+    compare_abs: true
+    reference:
+      kind: analytical
+      module: macneal_pinched_cylinder
+      fn: radial_disp_under_load
+      classification: published_benchmark
+    tol_rel: 0.02
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: MH_pinched_cylinder_refined
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: MacNeal & Harder 1985, pinched cylinder with diaphragms (Sec. 8), refined 24x24 octant mesh
+  license: Project-authored input based on cited published problem; source publication retains its copyright.
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  source_url: https://doi.org/10.1016/0168-874X(85)90003-4
+- id: MH_hemispherical_shell
+  family: macneal_harder
+  bdf: cases/MH_hemispherical_shell/model.bdf
+  sol: 101
+  quantities:
+  - name: radial_disp_at_load
+    kind: displacement
+    selector:
+      node: 5
+      dof: 1
+    reference:
+      kind: analytical
+      module: macneal_hemispherical_shell
+      fn: radial_disp_at_load
+      classification: published_benchmark
+    tol_rel: 0.1
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: MH_hemispherical_shell
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: Ko, Y.; Lee, Y.; Lee, P.-S.; Bathe, K.-J. (2017), Computers and Structures 193:187-206, Sec.3.7/Table15,
+    DOI:10.1016/j.compstruc.2017.08.003; 18-degree opening variant.
+  license: Project-authored input based on cited published problem; source publication retains its copyright.
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  source_url: https://doi.org/10.1016/0168-874X(85)90003-4
+  convergence:
+  - id: MH_hemispherical_shell_N08
+    family: macneal_harder
+    bdf: cases/MH_hemispherical_shell/convergence/N08/model.bdf
+    sol: 101
+    quantities:
+    - name: radial_disp_at_load
+      kind: displacement
+      selector:
+        node: 9
+        dof: 1
+      reference:
+        kind: analytical
+        module: macneal_hemispherical_shell
+        fn: radial_disp_at_load
+        classification: published_benchmark
+      tol_rel: 0.1
+    citation: Ko, Y.; Lee, Y.; Lee, P.-S.; Bathe, K.-J. (2017), Computers and Structures 193:187-206, Sec.3.7/Table15,
+      DOI:10.1016/j.compstruc.2017.08.003; 18-degree opening variant.
+    license: Project-authored convergence input based on cited published problem.
+    publication_role: mesh_convergence
+    mesh_axial: 8
+    mesh_circumferential: 8
+  - id: MH_hemispherical_shell_N16
+    family: macneal_harder
+    bdf: cases/MH_hemispherical_shell/convergence/N16/model.bdf
+    sol: 101
+    quantities:
+    - name: radial_disp_at_load
+      kind: displacement
+      selector:
+        node: 17
+        dof: 1
+      reference:
+        kind: analytical
+        module: macneal_hemispherical_shell
+        fn: radial_disp_at_load
+        classification: published_benchmark
+      tol_rel: 0.1
+    citation: Ko, Y.; Lee, Y.; Lee, P.-S.; Bathe, K.-J. (2017), Computers and Structures 193:187-206, Sec.3.7/Table15,
+      DOI:10.1016/j.compstruc.2017.08.003; 18-degree opening variant.
+    license: Project-authored convergence input based on cited published problem.
+    publication_role: mesh_convergence
+    mesh_axial: 16
+    mesh_circumferential: 16
+- id: TG_plate_uniaxial_buckling
+  family: classical
+  bdf: cases/TG_plate_uniaxial_buckling/model.bdf
+  sol: 105
+  quantities:
+  - name: first_buckling_lambda
+    kind: eigenvalue
+    selector:
+      mode: 1
+    reference:
+      kind: analytical
+      module: classical_plate_buckling
+      fn: simply_supported_uniaxial_first_mode
+    tol_rel: 0.03
+  - name: preload_ux_node_36
+    kind: static_preload_displacement
+    selector:
+      node: 36
+      dof: 1
+    reference:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: TG_plate_preload_ux
+      classification: historical_regression
+    tol_rel: 0.001
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: TG_plate_preload_ux
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: Timoshenko & Gere, Theory of Elastic Stability (1961), Ch. 9
+  license: Project-authored input based on cited published problem; source publication retains its copyright.
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  input_revision: Buckling subcase explicitly selects SPC=1; STATSUB selects preload and does not inherit its constraints.
+- id: BA_cylinder_axial_buckling
+  family: classical
+  bdf: cases/BA_cylinder_axial_buckling/model.bdf
+  sol: 105
+  quantities:
+  - name: classical_critical_stress
+    kind: eigenvalue
+    selector:
+      mode: 1
+    reference:
+      kind: analytical
+      module: classical_cylinder_buckling
+      fn: thin_cylinder_axial_critical
+      classification: analytical_screening
+    tol_rel: 0.15
+    notes: Ideal infinite-cylinder formula compared with a finite constrained sector. Screening tolerance retained
+      unchanged; no experimental capacity is inferred.
+  - name: preload_uz_node_1
+    kind: static_preload_displacement
+    selector:
+      node: 1
+      dof: 3
+    reference:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: BA_cylinder_preload_uz
+      classification: historical_regression
+    tol_rel: 0.001
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: BA_cylinder_preload_uz
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: Brush & Almroth, Buckling of Bars, Plates and Shells (1975), Ch. 5
+  license: Project-authored input based on cited published problem; source publication retains its copyright.
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  input_revision: Buckling subcase explicitly selects SPC=1; STATSUB selects preload and does not inherit its constraints.
+  convergence:
+  - id: BA_cylinder_axial_buckling_N16x04
+    family: classical
+    bdf: cases/BA_cylinder_axial_buckling/convergence/N16x04/model.bdf
+    sol: 105
+    quantities:
+    - name: classical_critical_stress
+      kind: eigenvalue
+      selector:
+        mode: 1
+      reference:
+        kind: analytical
+        module: classical_cylinder_buckling
+        fn: thin_cylinder_axial_critical
+        classification: analytical_screening
+      tol_rel: 0.15
+      notes: Ideal infinite-cylinder formula compared with a finite constrained sector. Screening tolerance retained
+        unchanged; no experimental capacity is inferred.
+    citation: Brush & Almroth, Buckling of Bars, Plates and Shells (1975), Ch. 5
+    license: Project-authored convergence input based on cited published problem.
+    publication_role: analytical_screening
+    mesh_axial: 16
+    mesh_circumferential: 4
+  diagnostics:
+  - id: BA_cylinder_axial_buckling_N32x08
+    family: classical
+    bdf: cases/BA_cylinder_axial_buckling/diagnostics/N32x08/model.bdf
+    sol: 105
+    citation: Brush & Almroth, Buckling of Bars, Plates and Shells (1975), Ch. 5
+    license: Project-authored convergence input based on cited published problem.
+    publication_role: diagnostic_partial
+    mesh_axial: 32
+    mesh_circumferential: 8
+    notes: Six EIGRL roots requested; five accepted. First candidate error is 0.43454%, but extraction completeness
+      is not established. Unshifted ND=1 returned no accepted roots; bounded EIGB/INV and SINV checks failed completeness.
+      This is a retained diagnostic, excluded from default validation qualification. The 16x4 companion is the finest
+      certified result.
+    status: diagnostic_partial
+  publication_role: analytical_screening
+- id: MYSTRAN_sol101_simple
+  family: mystran_xref
+  bdf: cases/MYSTRAN_sol101_simple/model.bdf
+  sol: 101
+  quantities:
+  - name: T1_node_1013
+    kind: displacement
+    selector:
+      node: 1013
+      dof: 1
+    reference:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      classification: historical_regression
+    tol_rel: 0.02
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: MYSTRAN_sol101_simple
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: MYSTRAN public test suite, Build_Test_Cases/statics/cquad4_pshell_center.bdf
+  license: MIT (MYSTRAN)
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+- id: MYSTRAN_sol105_buckling
+  family: mystran_xref
+  bdf: cases/MYSTRAN_sol105_buckling/model.bdf
+  sol: 105
+  quantities:
+  - name: lambda_1
+    kind: eigenvalue
+    selector:
+      mode: 1
+    reference:
+      kind: analytical
+      module: euler_cantilever_buckling
+      fn: first_buckling_load
+      classification: analytical
+    tol_rel: 0.05
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: MYSTRAN_sol105_buckling
+      tol_rel: 0.001
+      classification: historical_regression
+  citation: Euler fixed-free column Pcr = pi^2 E I/(4 L^2); independently authored reference calculation; input
+    adapted from MIT-licensed MYSTRAN public test.
+  license: MIT (MYSTRAN)
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+  description: One CBAR of length 10, fixed-free, axial unit compression. The Euler continuum limit is compared
+    with this deliberately coarse mesh.
+- id: CRM_wingbox_modal
+  family: crm
+  bdf: cases/CRM_wingbox_modal/model.bdf
+  sol: 103
+  quantities:
+  - name: eigenvalue_mode1
+    kind: eigenvalue
+    selector:
+      mode: 1
+    reference:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: CRM_wingbox_modal_mode1
+      classification: historical_regression
+    tol_rel: 0.05
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: CRM_wingbox_modal_mode1
+      tol_rel: 0.005
+      classification: historical_regression
+  - name: eigenvalue_mode2
+    kind: eigenvalue
+    selector:
+      mode: 2
+    reference:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: CRM_wingbox_modal_mode2
+      classification: historical_regression
+    tol_rel: 0.05
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: CRM_wingbox_modal_mode2
+      tol_rel: 0.005
+      classification: historical_regression
+  - name: eigenvalue_mode3
+    kind: eigenvalue
+    selector:
+      mode: 3
+    reference:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: CRM_wingbox_modal_mode3
+      classification: historical_regression
+    tol_rel: 0.05
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: CRM_wingbox_modal_mode3
+      tol_rel: 0.005
+      classification: historical_regression
+  - name: eigenvalue_mode4
+    kind: eigenvalue
+    selector:
+      mode: 4
+    reference:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: CRM_wingbox_modal_mode4
+      classification: historical_regression
+    tol_rel: 0.05
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: CRM_wingbox_modal_mode4
+      tol_rel: 0.005
+      classification: historical_regression
+  - name: eigenvalue_mode5
+    kind: eigenvalue
+    selector:
+      mode: 5
+    reference:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: CRM_wingbox_modal_mode5
+      classification: historical_regression
+    tol_rel: 0.05
+    parity:
+      kind: csv
+      path: historical_reference.csv
+      column: value
+      row_id: CRM_wingbox_modal_mode5
+      tol_rel: 0.005
+      classification: historical_regression
+  citation: TACS examples/crm/CRM_box_2nd.bdf (uCRM coarse wingbox); CQUADR -> CQUAD4 substitution; isotropic shell
+    properties from crm_frequency.py synthesised into the public runnable deck
+  license: Apache 2.0 (TACS)
+  reference_policy: Analytical or published targets establish validation; stored historical scalars establish regression
+    only.
+- id: ACA01_static
+  family: academic_analytical
+  bdf: cases/ACA01/cantilever_sol101_n32.bdf
+  sol: 101
+  quantities:
+  - name: tip_y
+    kind: displacement
+    selector:
+      node: 33
+      dof: 2
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: slender_tip_displacement
+    tol_rel: 0.005
+    unit: m
+  citation: University of Alberta, Euler Bernoulli Beam; independently derived end-load solution
+  source_url: https://engcourses-uofa.ca/books/introduction-to-solid-mechanics/plane-beam-approximations/euler-bernoulli-beam/
+  license: Project-authored analytical verification input; cited publications retain their copyright.
+  reference_policy: Independent analytical equation verification. All coarse-mesh errors are retained in the convergence
+    records; no external-solver scalar feeds acceptance.
+- id: ACA01_modal
+  family: academic_analytical
+  bdf: cases/ACA01/cantilever_sol103_n32.bdf
+  sol: 103
+  quantities:
+  - name: bending_eigenvalue_1
+    kind: eigenvalue
+    selector:
+      mode: 1
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: slender_modal_eigenvalue_1
+    tol_rel: 0.01
+    unit: rad^2/s^2
+  - name: bending_eigenvalue_2
+    kind: eigenvalue
+    selector:
+      mode: 2
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: slender_modal_eigenvalue_2
+    tol_rel: 0.01
+    unit: rad^2/s^2
+  - name: bending_eigenvalue_3
+    kind: eigenvalue
+    selector:
+      mode: 3
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: slender_modal_eigenvalue_3
+    tol_rel: 0.01
+    unit: rad^2/s^2
+  - name: bending_eigenvalue_4
+    kind: eigenvalue
+    selector:
+      mode: 4
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: slender_modal_eigenvalue_4
+    tol_rel: 0.01
+    unit: rad^2/s^2
+  citation: Slater and Timbo, Engineering Vibration Toolbox, continuous Euler beam eigenproblem
+  source_url: https://vibrationtoolbox.github.io/vibration_toolbox/reference/continuous.html
+  license: Project-authored analytical verification input; cited publications retain their copyright.
+  reference_policy: Independent analytical equation verification. All coarse-mesh errors are retained in the convergence
+    records; no external-solver scalar feeds acceptance.
+- id: ACA02_static
+  family: academic_analytical
+  bdf: cases/ACA02/timoshenko_n16.bdf
+  sol: 101
+  quantities:
+  - name: tip_y
+    kind: displacement
+    selector:
+      node: 17
+      dof: 2
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: short_tip_displacement
+    tol_rel: 0.0001
+    unit: m
+  citation: University of Alberta, Timoshenko Beam; independently derived solution with effective shear area5A/6
+  source_url: https://engcourses-uofa.ca/books/introduction-to-solid-mechanics/plane-beam-approximations/timoshenko-beam/
+  license: Project-authored analytical verification input; cited publications retain their copyright.
+  reference_policy: Independent analytical equation verification. All coarse-mesh errors are retained in the convergence
+    records; no external-solver scalar feeds acceptance.
+- id: ACA03_buckling
+  family: academic_analytical
+  bdf: cases/ACA03/cross_ply_sol105_n64.bdf
+  sol: 105
+  quantities:
+  - name: buckling_factor_1
+    kind: eigenvalue
+    selector:
+      mode: 1
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_buckling_factor_1
+    tol_rel: 0.02
+    unit: dimensionless
+  - name: buckling_factor_2
+    kind: eigenvalue
+    selector:
+      mode: 2
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_buckling_factor_2
+    tol_rel: 0.02
+    unit: dimensionless
+  - name: buckling_factor_3
+    kind: eigenvalue
+    selector:
+      mode: 3
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_buckling_factor_3
+    tol_rel: 0.02
+    unit: dimensionless
+  - name: buckling_factor_4
+    kind: eigenvalue
+    selector:
+      mode: 4
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_buckling_factor_4
+    tol_rel: 0.02
+    unit: dimensionless
+  - name: buckling_factor_5
+    kind: eigenvalue
+    selector:
+      mode: 5
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_buckling_factor_5
+    tol_rel: 0.02
+    unit: dimensionless
+  - name: buckling_factor_6
+    kind: eigenvalue
+    selector:
+      mode: 6
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_buckling_factor_6
+    tol_rel: 0.02
+    unit: dimensionless
+  citation: Tiwari, IIT Kanpur, Mechanics of Laminated Composite Structures, Lecture37; finite speciallyorthotropic
+    plate Navier solution
+  source_url: https://archive.nptel.ac.in/content/storage2/courses/112104161/L37.pdf
+  license: Project-authored analytical verification input; cited publications retain their copyright.
+  reference_policy: Independent analytical equation verification. All coarse-mesh errors are retained in the convergence
+    records; no external-solver scalar feeds acceptance.
+- id: ACA04_modal
+  family: academic_analytical
+  bdf: cases/ACA04/cross_ply_sol103_n64.bdf
+  sol: 103
+  quantities:
+  - name: modal_eigenvalue_1
+    kind: eigenvalue
+    selector:
+      mode: 1
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_modal_eigenvalue_1
+    tol_rel: 0.04
+    unit: rad^2/s^2
+  - name: modal_eigenvalue_2
+    kind: eigenvalue
+    selector:
+      mode: 2
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_modal_eigenvalue_2
+    tol_rel: 0.04
+    unit: rad^2/s^2
+  - name: modal_eigenvalue_3
+    kind: eigenvalue
+    selector:
+      mode: 3
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_modal_eigenvalue_3
+    tol_rel: 0.04
+    unit: rad^2/s^2
+  - name: modal_eigenvalue_4
+    kind: eigenvalue
+    selector:
+      mode: 4
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_modal_eigenvalue_4
+    tol_rel: 0.04
+    unit: rad^2/s^2
+  - name: modal_eigenvalue_5
+    kind: eigenvalue
+    selector:
+      mode: 5
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_modal_eigenvalue_5
+    tol_rel: 0.04
+    unit: rad^2/s^2
+  - name: modal_eigenvalue_6
+    kind: eigenvalue
+    selector:
+      mode: 6
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: cross_ply_modal_eigenvalue_6
+    tol_rel: 0.04
+    unit: rad^2/s^2
+  citation: Leissa, Vibration of Plates, NASA SP-160,1969; independently assembled symmetric-laminate Navier spectrum
+  source_url: https://ntrs.nasa.gov/citations/19700009156
+  license: Project-authored analytical verification input; cited publications retain their copyright.
+  reference_policy: Independent analytical equation verification. All coarse-mesh errors are retained in the convergence
+    records; no external-solver scalar feeds acceptance.
+- id: ACA05_nonlinear
+  family: academic_analytical
+  bdf: cases/ACA05/membrane_n08_stretch1p100.bdf
+  sol: 106
+  quantities:
+  - name: tip_x
+    kind: displacement
+    selector:
+      node: 9
+      dof: 1
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: membrane_tip_displacement_110
+    tol_rel: 0.0001
+    unit: m
+  - name: lateral_contraction
+    kind: displacement
+    selector:
+      node: 73
+      dof: 2
+    reference:
+      kind: analytical
+      module: academic_references
+      fn: membrane_lateral_contraction_110
+    tol_rel: 0.0001
+    unit: m
+  citation: INL MOOSE, St Venant-Kirchhoff model; independent homogeneous plane-stress first Piola stress/stretch
+    solution
+  source_url: https://mooseframework.inl.gov/source/materials/lagrangian/ComputeStVenantKirchhoffStress.html
+  license: Project-authored analytical verification input; cited publications retain their copyright.
+  reference_policy: Independent analytical equation verification. All coarse-mesh errors are retained in the convergence
+    records; no external-solver scalar feeds acceptance.

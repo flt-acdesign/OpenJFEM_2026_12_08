@@ -1,2 +1,78 @@
-# OpenJFEM_2026_12_08
-Public repository for the OpenJFEM Finite Elements Solver coded and its associated applications
+# OpenJFEM
+
+JFEM is a Julia finite-element solver for static, modal, buckling and nonlinear
+structural analysis. The repository includes **JFEM-Boxer**, **PANDEATOR** and a
+browser **results viewer**.
+
+## Install and launch
+
+Download the [public JFEM repository](https://github.com/flt-acdesign/OpenJFEM_2026_12_08) with **Code / Download ZIP** and extract it.
+**Run setup at the repository root before launching any app.** Choose your operating system:
+
+| Operating system | Instructions and launchers |
+| --- | --- |
+| Windows | Run [`setup.cmd`](setup.cmd), then see [Windows](<__Start here!__/Windows/README.md>) |
+| Linux | Run `bash setup.sh`, then see [Linux](<__Start here!__/Linux/README.md>) |
+| macOS | Run `bash setup.command`, then see [Mac](<__Start here!__/Mac/README.md>) |
+
+The single root setup installs the shared packages and automatically reuses or
+builds a compatible shared Julia image. **Setup checks available memory first.**
+If memory is insufficient or the image build fails, setup reports the reason and
+continues successfully without the image. Boxer, PANDEATOR, the solver and their
+workers provide the same features through ordinary Julia loading.
+Each app also has its own `Windows/`, `Linux/` and `Mac/` launcher folders
+under [`APPS/`](APPS/README.md). Only the shared setup launchers live at the repository root. Run setup again after a Julia or dependency update to check the packages.
+
+No image-build decision is required during normal installation. When a build
+can proceed, it may take an hour or longer; keep the console open. If setup uses
+the automatic fallback, app startup and the first calculation may compile Julia
+code. Later calculations reuse the running process and package cache. See your
+OS guide for repair and the explicit `--no-sysimage` option.
+
+| Application | Purpose |
+| --- | --- |
+| **JFEM-Boxer** | Build lifting-surface models, define loads, run FE and sensitivity analyses, and inspect results. |
+| **PANDEATOR** | Generate and analyse stiffened panels. |
+| **Results viewer** | Open existing `.jfem` results without a server. |
+| **JFEM solver** | Run a Reference deck or a supported Abaqus input directly. |
+
+![JFEM-Boxer displaying a lifting-surface model](<utils/images/fgen-model.png>)
+
+**Project / Read Abaqus** in Boxer opens local `.inp` or `.inp.gz` meshes
+and supported static/modal analyses. Inspect named sets and diagnostics, or
+explicitly add material, constraints and loads to a mesh-only solid model.
+See [Abaqus import and its supported subset](APPS/JFEM-Boxer/README.md#read-an-abaqus-input)
+for the workflow and a [JuliaFEM/FEModels](https://github.com/JuliaFEM/FEModels)
+example. Boxer renders solid surfaces and preserves all ten nodes of quadratic
+tetrahedra, including when opening current `.jfem` result files.
+
+**Read Nastran / Folder fragments** collects loose input fragments recursively
+with a reviewed file list and conflict checks. Boxer's **Utils** tab can cut
+linear shell/beam models, move and repeat sections, review coincident nodes,
+and save an edited deck or portable Study. See the
+[FE editing workflow](APPS/JFEM-Boxer/README.md#cut-and-stretch-an-fe-model-in-utils).
+
+Supporting decks, images, automation helpers and solver regression tests are grouped
+in [`utils/`](utils/README.md). Generated Julia images in `sysimage/` stay local;
+images are reused or built locally when resources permit.
+
+## Guides and solver reference
+
+- [Illustrated installation PDF](<__Start here!__/jfem_2026_installation_guide.pdf>)
+- [JFEM-Boxer user guide](Reference_documentation/00_Getting_Started/jfem_2026_fgen_user_guide.pdf)
+- [Solver commands, exports and automation](<utils/julia_tools/README.md>)
+- [Solver capabilities](general_description.md), [apps](APPS/README.md) and [documentation index](Reference_documentation/README.md)
+
+## Validation
+
+The [illustrated validation collection](validation/README.md) contains 18 case
+folders with models, recorded results, two-page cards and explicit tolerances.
+Its default check compares 44 quantities; coarse-mesh failures and historical
+regression targets remain identified. See the [results summary](validation/VALIDATION_SUMMARY.md)
+and [automated tests](utils/test/README.md) to verify a checkout.
+
+## Contribute
+
+Contributions are not accepted yet. The project is evolving quickly and is
+still immature; interfaces and workflows may change. See
+[the contribution policy](CONTRIBUTING.md).

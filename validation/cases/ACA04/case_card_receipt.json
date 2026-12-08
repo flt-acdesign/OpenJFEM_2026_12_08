@@ -1,0 +1,20 @@
+{
+  "schema": "jfem.validation.case_card.v1",
+  "case_id": "ACA04",
+  "built_utc": "2026-12-08T17:11:30.647376+00:00",
+  "pdf_pages": 2,
+  "case_metadata_sha256": "001aef3a411dc549c91cefce767635f05f45c6db9c54f490cb57d42e0123ed88",
+  "visual_data_sha256": "cac65a796e837b1d0db5782c60b79fef0f477320956dafbc692df7898971eef5",
+  "builder_sha256": "5f8875e1b54d5f531302f8787577f9fbf78a1ba9fb33e4d1a1f9b296e3cfafae",
+  "source": "Recorded JFEM numerical fields; no synthetic deformation fields",
+  "artifacts": {
+    "case_card.pdf": "9b8b7111eaedb62be8e1c0efbb8f70b5601d4c4fe6007e6c2a2588a86ce60991",
+    "metrics.csv": "7350d795ad28031e18540e186765fd2e09a01a71fe04f440d1eea722fceedecc",
+    "figures/deformation.png": "a9ab9d7d99e9b74aa966644b3337706fb3b2858224ae842001fd2d81663fe884",
+    "figures/deformation.svg": "57f028bdc12c76bd8566ed9b55e8cc6c3b2e58a811d34b83197cdcf043bebd17",
+    "figures/modes.png": "dc5ee744df5e77219804862e52838138f492c00afcb4220b790a1782d9912f3a",
+    "figures/modes.svg": "c09a859e004b2bedebb22f6a2a32618b4614f50e88a2236f4bc8e28bff7bd1d2",
+    "figures/response.png": "d1a78a6f2711a61aec981124de19c0b1757066f8ef5970bff2650b28dd145428",
+    "figures/response.svg": "6b096c0840036d865b070823073abd65cc2416137e45190817893985f03defa2"
+  }
+}

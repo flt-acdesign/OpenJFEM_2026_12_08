@@ -1,0 +1,70 @@
+{
+  "schema": "jfem.validation.published_case.v1",
+  "case_id": "MH_twisted_beam_in_plane",
+  "solver_revision": "Archived solver build used for this recorded run",
+  "built_utc": "2026-12-08T17:11:30.647376+00:00",
+  "evidence_class": "Published shell benchmark",
+  "artifact_provenance": "Publicly curated input, native JFEM output and original figures; sources and limits in case.json and adjacent notices.",
+  "files": {
+    "case.json": {
+      "sha256": "52bfece341180ab4640de991ac99d827d157f61a60ca35f2f06951e5561cccaf",
+      "bytes": 2133
+    },
+    "case_card.pdf": {
+      "sha256": "2584c67bc7b320fa66e55163fcdca2f4a48e1bbe50a986c33a042a6cc02cacc5",
+      "bytes": 206937
+    },
+    "case_card_receipt.json": {
+      "sha256": "04224c46389b637908d36ebc2d49ee1611349bb6415b813ec2f3a3ac8d8a42da",
+      "bytes": 1097
+    },
+    "figures/deformation.png": {
+      "sha256": "c75cbf7986b368c29025b473801832cadc7a9337fc047dd0d14e6e6f285b95ec",
+      "bytes": 105730
+    },
+    "figures/deformation.svg": {
+      "sha256": "a830da27813d03f4cac52f96c7c4d3aacd5c59e6ce9a02c1673b9af7d38ad77a",
+      "bytes": 19305
+    },
+    "figures/response.png": {
+      "sha256": "669184ce5ec1eff605efb033653c536e24a33e934273e683578bcab74b71b4ca",
+      "bytes": 44967
+    },
+    "figures/response.svg": {
+      "sha256": "e8556aa0888764a199a14e29a6c5e12df0f193cab03f07358c685487318de0c3",
+      "bytes": 8793
+    },
+    "metrics.csv": {
+      "sha256": "d53d214293c35b15b71d63f1d854dbf6c1dcefec7039e7b44e2a74030715fa36",
+      "bytes": 165
+    },
+    "model.bdf": {
+      "sha256": "123506da7017310f9fc7ccc722c44a5278f59027555af03f59bf5e1b52d431b6",
+      "bytes": 3206
+    },
+    "results/provenance.json": {
+      "sha256": "8bed0cbd0fea94a49f41302a72181cd266c748a1b67cf103501beca27d8a3849",
+      "bytes": 1394
+    },
+    "results/results.json": {
+      "sha256": "3028c90ed7078b00cc46eca2f9ab415af664bcd128be7c7d39beb2e545db7be7",
+      "bytes": 828
+    },
+    "results/twisted_beam.jfem": {
+      "sha256": "16d81bb8c54827a53fec4f2627dcfdc4fd8ec9f83c21a43f17b8ed20b8d03a2b",
+      "bytes": 1832
+    },
+    "results/twisted_beam.JU.JSON": {
+      "sha256": "7f26e520e81e16a2fcb77f9647436a95672bb4e3ce4c761578874e28025852f9",
+      "bytes": 18290
+    },
+    "results/twisted_beam.TIMINGS.JSON": {
+      "sha256": "57de068a526a182413800d01f87cd32c35e3cf6e230bf69c174e5ffabd797ea2",
+      "bytes": 16773
+    },
+    "results/visual_data.json": {
+      "sha256": "d0469b01bd32ef0788cecff65478171d62a76a9b038482ffeb15c1725e4f2702",
+      "bytes": 11896
+    }
+  }
+}
