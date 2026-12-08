@@ -59,7 +59,9 @@ images are reused or built locally when resources permit.
 ## Guides and solver reference
 
 - [Illustrated installation PDF](<__Start here!__/jfem_2026_installation_guide.pdf>)
-- [JFEM-Boxer user guide](Reference_documentation/00_Getting_Started/jfem_2026_fgen_user_guide.pdf)
+- [JFEM-Boxer user guide](Reference_documentation/00_Getting_Started/jfem_2026_fgen_user_guide.pdf) — installation, Study files, SOL101, reserve factors and sizing.
+- [Reserve Factor Calculation Methods in JFEM-Boxer](Reference_documentation/06_JFEM-Boxer/Structures/JFEM_Boxer_Reserve_Factor_Methods_2026-12-08_v1.1.pdf) — load policy, strength, local buckling and worked examples.
+- [Adjoint sensitivities of reserve factors and minimum-mass optimization](Reference_documentation/06_JFEM-Boxer/Structures/JFEM_Boxer_RF_Adjoint_Sensitivities_and_Mass_Optimization_2026-12-08_v1.0.pdf) — equilibrium derivatives, multicase RF constraints and independent final verification.
 - [Solver commands, exports and automation](<utils/julia_tools/README.md>)
 - [Solver capabilities](general_description.md), [apps](APPS/README.md) and [documentation index](Reference_documentation/README.md)
 

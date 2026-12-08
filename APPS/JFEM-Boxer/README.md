@@ -2,6 +2,8 @@
 
 # JFEM-Boxer
 
+Read the [illustrated Boxer user guide](../../Reference_documentation/00_Getting_Started/jfem_2026_fgen_user_guide.pdf), the [reserve-factor calculation methods](../../Reference_documentation/06_JFEM-Boxer/Structures/JFEM_Boxer_Reserve_Factor_Methods_2026-12-08_v1.1.pdf), or the [RF adjoint sensitivities and minimum-mass sizing guide](../../Reference_documentation/06_JFEM-Boxer/Structures/JFEM_Boxer_RF_Adjoint_Sensitivities_and_Mass_Optimization_2026-12-08_v1.0.pdf).
+
 This folder (`APPS/JFEM-Boxer`) is the authoritative application source.
 Develop and run Boxer here, using the repository root Julia project and optional shared
 sysimage. Launch from `Windows/JFEM-Boxer.cmd`, `Linux/JFEM-Boxer.sh` or
