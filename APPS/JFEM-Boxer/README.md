@@ -2700,25 +2700,9 @@ compares what Gemini says with what was actually carried out: if a reply announc
 a change but no action ran, a **Boxer check** entry says that nothing changed and
 Gemini is asked once to make the change.
 
-**Facts from outside the Study.** A question about the real world, for example
-"look up the wing planform of a Boeing 777" or "what is the yield strength of
-7075-T6?", is answered in a few seconds from what Gemini remembers. Gemini says that
-such values are from memory and approximate; for well-known aircraft and common
-materials they are usually close, for recent or obscure things they can be wrong.
+**Looking up public data.** Ask Gemini to “look up the span”, “use internet data”, or “check that online”. Boxer sends the search phrase to Google and displays the returned sources. If Google’s text and voice search services cannot supply a grounded answer, Boxer can retrieve public Wikipedia excerpts and link to the articles. A request specifying Google uses Google alone. An explicit request to work offline skips the lookup. Gemini labels values supplied from memory as estimates. Review the cited material for the quantities and units you intend to use.
 
-**Searching the internet.** Gemini searches the web only when you ask for it in so
-many words: "search the web for the wing planform of a Boeing 777", "check that
-online", "google the yield strength of 7075-T6". The search is made from your
-browser with the same key. The conversation
-shows a **Web search** entry with what was found, the Google searches that were made
-(as links) and the sources Google named, and Gemini then tells you the values.
-Neither kind of answer changes the Study; ask for that separately ("set the aspect ratio and
-the sweep to those values"). Check values that matter against the linked searches:
-the answer is a short summary of search results. With a free key a search takes 15
-to 60 seconds, because Google allows searches only on its older voice model: Boxer
-opens a short separate session on that model for each search and asks twice if it
-answers with nothing. A key with a paid allowance is answered in text in a few
-seconds. If the search fails, Gemini answers from its own knowledge and says so.
+**Creating a native CAD model.** Ask Gemini to “create the model in SolidCraft”. It starts the same export as **Create in SolidCraft**, using the current Study and export settings. Chat can read the job’s progress, verified solid count, saved file path and any error. If opening the SolidCraft window fails after the file was saved, the export status retains the path.
 
 **When Google drops a session.** Google ends a session by itself after some
 minutes, and its voice service sometimes closes an accepted session in the middle

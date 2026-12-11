@@ -4945,6 +4945,7 @@ async function runJfem() {
   state.solverStarting = true;
   beginAnalysisResults('JFEM analysis',{source:'jfem'});
   state.jobAnalysisEpoch=state.analysisEpoch;
+  state.jfemCompletion=null;
   const preparationStarted=performance.now();
   state.runActivityStarted=preparationStarted;
   const token = activity()?.begin("Preparing JFEM analysis", {detail:state.importedDeck?'Using the imported model and writing its analysis input…':"Building the model and writing solver inputs…"});
@@ -5012,7 +5013,10 @@ async function runJfem() {
   } finally {
     activity()?.end(token);
     state.solverStarting = false;
-    if (!launched) { solverActivity(false); setBusy(false); }
+    if (!launched) {
+      state.jfemCompletion={epoch:state.jobAnalysisEpoch,outcome:"failed"};
+      solverActivity(false); setBusy(false);
+    }
   }
 }
 
@@ -5099,6 +5103,7 @@ async function pollJfem() {
 }
 
 function finishRun(ok, outcome = "", detail = "") {
+  state.jfemCompletion={epoch:state.jobAnalysisEpoch,outcome:outcome||(ok?"done":"failed")};
   if (state.pollTimer !== null) clearTimeout(state.pollTimer);
   state.pollTimer = null;
   state.polling = false;
@@ -9525,6 +9530,7 @@ if (typeof WingGeometryExport !== "undefined") {
 }
 if (typeof WingSolidCraftExport !== "undefined") {
   state.solidcraftExport = WingSolidCraftExport.create({
+    studyEpoch: () => state.studyEpoch,
     document, getParameters: () => collectParams(), activity: activity(), log,
     isImported: () => !!(state.importedDeck || state.diskResults),
     isAvailable: () => state.autoMeshReady && !state.loadingInput && !state.workspaceBusy && state.schema.length > 0,

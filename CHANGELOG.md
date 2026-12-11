@@ -4,6 +4,8 @@
 
 ### Applications and installation
 
+- Boxer chat accepts natural-language web lookups, returns source links and reports search failures. It can start a native SolidCraft export and read its status and file path. The CAD bridge supports the current and earlier SolidCraft command interfaces. Canonical load inputs resolve directly, and a solve waits for rejected load edits in the same chat request to be corrected.
+
 - Shared setup installs dependencies for the Julia solver, Boxer, PANDEATOR and the results viewer. Launchers support normal Julia loading when a shared image cannot be built or reused.
 - Boxer initializes a new local input from built-in parameters. The CASA C-212 tutorial Study is included under `APPS/JFEM-Boxer/examples/CASA_212/`.
 - Desktop file selection supports the Windows Common Item Dialog, the macOS chooser and Linux desktop file choosers. Folder imports retain relative INCLUDE resolution.
